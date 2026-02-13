@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ValentineFlix 💘</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="profiles-bg">
+
+  <!-- INTRO -->
+  <div id="intro" class="intro" aria-hidden="false">
+    <div class="intro-logo">
+      <span class="intro-text">San Valentín</span>
+      <span class="intro-bar"></span>
+    </div>
+    <button id="skipIntro" class="btn ghost intro-skip" type="button">Saltar</button>
+  </div>
+
+  <!-- PERFILES (solo botones) -->
+  <main id="profiles" class="profiles hidden">
+    <h1>¿Quién está viendo?</h1>
+
+   <button class="profile-card" id="btnYo" type="button">
+      <div class="avatar">
+        <img src="assets/profiles/naye.png" alt="Naye">
+      </div>
+      <span>Naye</span>
+    </button>
+
+    <button class="profile-card" id="btnNovio" type="button">
+      <div class="avatar">
+        <img src="assets/profiles/memo.png" alt="Memo">
+      </div>
+      <span>Memo</span>
+    </button>
+
+
+    <p class="muted" style="max-width:720px; text-align:center; margin:14px auto 0; font-size: 1.05rem; font-weight: 500;">
+      Selecciona un perfil
+    </p>
+  </main>
+
+  <script>
+    const introEl = document.getElementById("intro");
+    const profilesEl = document.getElementById("profiles");
+    const skipBtn = document.getElementById("skipIntro");
+
+    function endIntro(){
+      introEl.style.display = "none";
+      profilesEl.classList.remove("hidden");
+    }
+
+    // 5 segundos
+    setTimeout(endIntro, 5000);
+    skipBtn.addEventListener("click", endIntro);
+
+    // ✅ Sin localStorage: solo redirige al index
+    document.getElementById("btnYo").addEventListener("click", ()=>{
+      window.location.href = "landing.html";
+    });
+
+    document.getElementById("btnNovio").addEventListener("click", ()=>{
+      window.location.href = "landing.html";
+    });
+  </script>
+
+</body>
+</html>

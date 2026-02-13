@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ValentineFlix 💘</title>
+  <link rel="icon" type="image/png" href="assets/thumbs/icono.png">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="brand">Valentine<span>Flix</span></div>
+
+    <div class="nav-actions">
+      
+      <input id="search" class="search" type="search" placeholder="Buscar..." />
+      <button id="myListBtn" class="btn ghost">Mi lista</button>
+      <button id="changeProfile" class="btn ghost">Cambiar perfil</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 id="heroTitle">Nuestra serie 💖</h1>
+      <p id="heroDesc">
+        7 episodios de recuerdos, risas y planes… con final feliz.
+      </p>
+      <div class="hero-buttons">
+        <button id="playHero" class="btn">▶ Reproducir</button>
+        <button id="nextHero" class="btn ghost">⏭ Siguiente episodio</button>
+      </div>
+      <div class="badges">
+        <span class="badge">Romance</span>
+        <span class="badge">Comedia</span>
+        <span class="badge">Basado en hechos reales</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENIDO -->
+  <main class="container">
+
+    <section class="row">
+      <div class="row-head">
+        <h2>Continuar historia</h2>
+        <small class="muted">Orden lineal</small>
+      </div>
+      <div id="rowContinue" class="row-strip"></div>
+    </section>
+
+    <section class="row">
+      <div class="row-head">
+        <h2>Momentos</h2>
+        <small id="count"></small>
+      </div>
+      <div id="rowMomentos" class="row-strip"></div>
+    </section>
+
+    <section class="row">
+      <div class="row-head">
+        <h2>Citas</h2>
+      </div>
+      <div id="rowCitas" class="row-strip"></div>
+    </section>
+
+     <section class="row">
+      <div class="row-head">
+        <h2>Planes</h2>
+      </div>
+      <div id="rowPlanes" class="row-strip"></div>
+    </section>
+
+  </main>
+
+  <!-- MODAL -->
+  <div id="modalBackdrop" class="backdrop hidden" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <button id="closeModal" class="modal-close" aria-label="Cerrar">✕</button>
+
+      <div class="modal-media" id="mMedia"></div>
+
+      <div class="modal-body">
+        <div class="modal-head">
+          <h3 id="mTitle"></h3>
+          <div class="modal-actions">
+            <button id="mPlay" class="btn">▶ Reproducir</button>
+            <button id="mNext" class="btn ghost">⏭ Siguiente episodio</button>
+            <button id="mAdd" class="btn ghost">＋ Mi lista</button>
+          </div>
+        </div>
+
+        <p id="mDesc" class="muted"></p>
+
+        <div class="meta">
+          <span id="mEp" class="pill"></span>
+          <span id="mCat" class="pill"></span>
+          <span id="mYear" class="pill"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- JS -->
+  <script src="app.js"></script>
+
+</body>
+</html>
